@@ -15,7 +15,7 @@ which is how the game breaks down the math.
 Install the latest Python version [here](https://www.python.org/downloads/)
 
 ### Running
-Run using
+Open the terminal and run
 ```bash
 python3 "[quiz.py file path]"
 ```
