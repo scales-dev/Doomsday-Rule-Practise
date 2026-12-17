@@ -50,7 +50,7 @@ def is_pre_leap_day(day, month, year):
     # Non leap years don't need decrementing, we ignore them.
     if not is_leap_year(year):
         return False
-    return month.name == "January" or (month.name == "February" and day < 2)
+    return month.name == "January" or (month.name == "February" and day < 29)
 
 def get_random_year():
   # It isn't any extra effort calculating the 1500's or 2500's, but these are the ones I personally commited to memory
