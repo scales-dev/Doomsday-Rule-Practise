@@ -13,6 +13,7 @@ which is how the game breaks down the math.
 
 ### Installing Python
 Install the latest Python version [here](https://www.python.org/downloads/)
+I personally used Python 3.14.4
 
 ### Running
 Open the terminal and run
@@ -101,7 +102,6 @@ This requires helper functions for getting the century and year of century value
 as well as checking if a leap day is yet to occur
 ```py
 def get_century_value(year):
-def get_century_value(year):
   assert year >= 1000 and year <= 9999
 
   century = int(str(year)[:2])
@@ -133,7 +133,7 @@ def is_pre_leap_day(day, month, year):
     # Non leap years don't need decrementing, we ignore them.
     if not is_leap_year(year):
         return False
-    return month.name == "January" or (month.name == "February" and day < 2)
+    return month.name == "January" or (month.name == "February" and day < 29)
 ```
 
 With these functions, the program can now pick a random calender day, calculate what day of the week it is, and ask the player to guess.
